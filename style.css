@@ -244,10 +244,7 @@ body {
 
 .dk-hero-right {
   position: relative;
-  border-radius: 14px;
-  overflow: hidden;
-  border: 1.5px solid rgba(25, 230, 255, 0.45);
-  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.7);
+ 
   height: 270px;
 }
 
