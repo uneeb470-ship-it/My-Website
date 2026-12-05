@@ -4,389 +4,513 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DRONEklik – Kreativitet Uden Grænser</title>
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,600;0,700;0,800;0,900;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-  <!-- Separate CSS File -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800;1,900&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500;1,700;1,800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- ================= 1. TOP HEADER START ================= -->
-  <header class="dk-header">
-    <div class="dk-left-group">
-      <a href="#" class="dk-logo-area">
-        <svg class="dk-drone-icon" viewBox="0 0 120 55" xmlns="http://www.w3.org/2000/svg">
-          <rect x="8" y="8" width="32" height="3" rx="1.5"/>
-          <rect x="80" y="8" width="32" height="3" rx="1.5"/>
-          <rect x="20" y="16" width="24" height="2.5" rx="1"/>
-          <rect x="76" y="16" width="24" height="2.5" rx="1"/>
-          <rect x="22" y="10" width="4" height="8"/>
-          <rect x="94" y="10" width="4" height="8"/>
-          <rect x="31" y="17" width="3" height="6"/>
-          <rect x="86" y="17" width="3" height="6"/>
-          <path d="M22 18 L48 24 L72 24 L98 18 L98 22 L74 29 L46 29 L22 22 Z"/>
-          <polygon points="45,22 75,22 70,34 50,34"/>
-          <circle cx="60" cy="38" r="5.5"/>
-          <circle cx="60" cy="38" r="2.2" fill="#050a0f"/>
-          <path d="M48 33 L40 46 L35 46" stroke="#19e6ff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-          <path d="M72 33 L80 46 L85 46" stroke="#19e6ff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-        </svg>
+  <div class="dk-page-wrapper">
 
-        <div class="dk-brand-text">
-          <span class="white">DRONE</span><span class="cyan">klik</span>
-        </div>
-      </a>
-      <div class="dk-divider"></div>
-    </div>
+    <!-- ================= HEADER & NAVIGATION ================= -->
+    <header class="dk-header">
+      <div class="dk-container dk-header-inner">
+        
+        <!-- Brand Logo -->
+        <a href="#" class="dk-logo" aria-label="DRONEklik Forside">
+          <!-- Custom Drone SVG Icon -->
+          <svg class="dk-drone-icon" viewBox="0 0 64 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 8H22M42 8H60M13 8V13M51 8V13M13 13L25 18H39L51 13M26 18L22 26M38 18L42 26M28 21H36V25H28V21Z" stroke="#00e5ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="32" cy="23" r="2" fill="#00e5ff"/>
+          </svg>
+          <span class="dk-logo-main">DRONE</span><span class="dk-logo-sub">klik</span>
+        </a>
 
-    <nav class="dk-nav">
-      <a href="#" class="dk-nav-item active">FORSIDE</a>
-      <a href="#" class="dk-nav-item">
-        WEBSHOP
-        <svg class="dk-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
-      </a>
-      <a href="#" class="dk-nav-item">
-        SPORTSSKOLER &amp; CAMPS
-        <svg class="dk-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
-      </a>
-      <a href="#" class="dk-nav-item">
-        FOTO &amp; VIDEO
-        <svg class="dk-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
-      </a>
-      <a href="#" class="dk-nav-item">
-        DESIGN &amp; PRODUKTION
-        <svg class="dk-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
-      </a>
-      <a href="#" class="dk-nav-item">KLIENTER</a>
-      <a href="#" class="dk-nav-item">KONTAKT</a>
-    </nav>
+        <span class="dk-header-divider"></span>
 
-    <a href="#" class="dk-cart-btn" aria-label="Indkøbskurv">
-      <svg class="dk-cart-icon" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
-        <circle cx="9" cy="20" r="1.5" fill="#ffffff"></circle>
-        <circle cx="18" cy="20" r="1.5" fill="#ffffff"></circle>
-        <path d="M2 3h3l2.6 11.5a1.5 1.5 0 0 0 1.5 1.2h8.8a1.5 1.5 0 0 0 1.4-1.1L21 7H6"></path>
-      </svg>
-      <span class="dk-cart-badge">0</span>
-    </a>
-  </header>
-  <!-- ================= TOP HEADER END ================= -->
+        <!-- Mobile Menu Toggle -->
+        <button class="dk-mobile-toggle" aria-label="Åbn menu" onclick="document.querySelector('.dk-nav').classList.toggle('is-open')">
+          <span></span><span></span><span></span>
+        </button>
 
-  <!-- ================= MAIN WRAPPER (HERO + CARDS) ================= -->
-  <main class="dk-main-wrapper">
-    <!-- Background Image Layer -->
-    <div class="dk-page-bg">
-      <img src="DRONEKLIK IAMGES/images (11).jpg" alt="Background">
-      <div class="dk-page-overlay"></div>
-    </div>
+        <!-- Main Nav -->
+        <nav class="dk-nav">
+          <ul class="dk-nav-list">
+            <li><a href="#" class="active">FORSIDE</a></li>
+            <li><a href="#webshop">WEBSHOP <span class="dk-chevron">⌄</span></a></li>
+            <li><a href="#sportsskoler">SPORTSSKOLER &amp; CAMPS <span class="dk-chevron">⌄</span></a></li>
+            <li><a href="#foto-video">FOTO &amp; VIDEO <span class="dk-chevron">⌄</span></a></li>
+            <li><a href="#design">DESIGN &amp; PRODUKTION <span class="dk-chevron">⌄</span></a></li>
+            <li><a href="#klienter">KLIENTER</a></li>
+            <li><a href="#kontakt">KONTAKT</a></li>
+          </ul>
+        </nav>
 
-    <div class="dk-content-container">
+        <!-- Cart Button -->
+        <a href="#kurv" class="dk-cart-btn" aria-label="Indkøbskurv">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1.5"></circle>
+            <circle cx="19" cy="21" r="1.5"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+        </a>
 
-      <!-- ================= 2. HERO SECTION START ================= -->
-      <section class="dk-hero-grid">
+      </div>
+    </header>
+
+    <!-- ================= HERO SECTION (ELEMENTOR EASY-SWAP READY) ================= -->
+    <section class="dk-hero">
+      <!-- Background Image Wrapper: Client can easily replace this <img> in Elementor Pro -->
+      <div class="dk-hero-bg-wrap">
+        <img src="images/hero-composite.jpg" alt="Droneklik Visuelt Univers" class="dk-hero-bg-img">
+        <div class="dk-hero-vignette"></div>
+      </div>
+
+      <div class="dk-container dk-hero-inner">
+        
+        <!-- Left Editable Text & CTA Buttons -->
         <div class="dk-hero-left">
           <h1 class="dk-hero-title">
-            KREATIVITET<br>
-            UDEN GRÆNSER.
+            <span class="dk-title-white">KREATIVITET</span>
+            <span class="dk-title-turquoise">
+              UDEN GRÆNSER.
+              <span class="dk-title-underline"></span>
+            </span>
           </h1>
+
           <p class="dk-hero-subtitle">
             Foto, drone, webdesign, grafisk design, skilte, facader,<br>
             print og tøjtryk – samlet ét sted.
           </p>
-          <div class="dk-hero-actions">
-            <a href="#" class="dk-pill-btn">
-              <span>KUNSTIG INTELLIGENS (AI)</span>
-              <span>→</span>
+
+          <div class="dk-hero-ctas">
+            <a href="#ai" class="dk-pill-btn dk-pill-ai">
+              KUNSTIG INTELLIGENS (AI) <span class="dk-arrow">→</span>
             </a>
-            <a href="#" class="dk-pill-btn">
-              <span>▶</span>
-              <span>PHOTOSHOP</span>
+            <a href="#photoshop" class="dk-pill-btn dk-pill-ps">
+              <span class="dk-play-tri">▶</span> PHOTOSHOP
             </a>
           </div>
         </div>
 
-        <div class="dk-hero-right">
-          <img src="DRONEKLIK IAMGES/images (2).png" alt="Sports Car Showcase" class="dk-ferrari-img">
-      
-          <div class="dk-univers-box">
-            <div class="dk-univers-bar"></div>
-            <div class="dk-univers-content">
-              <div class="dk-univers-tag">DIT VISUELLE UNIVERS</div>
-              <h2 class="dk-univers-heading">En partner. Mange muligheder.</h2>
-              <p class="dk-univers-sub">TIL SPORT, ERHVERV OG PRIVATE.</p>
+        <!-- Center-Right Overlay Tagline -->
+        <div class="dk-hero-center-callout">
+          <span class="dk-callout-bar"></span>
+          <div class="dk-callout-text">
+            <span class="dk-callout-kicker">DIT VISUELLE UNIVERS</span>
+            <h2 class="dk-callout-main">En partner. Mange muligheder.</h2>
+            <span class="dk-callout-sub">TIL SPORT, ERHVERV OG PRIVATE.</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= MAIN CARDS SHOWCASE ================= -->
+    <main class="dk-main-content">
+      <div class="dk-container">
+
+        <!-- ROW 1: 3 SPORTS CARDS WITH POP-OUT CUTOUTS -->
+        <section id="sportsskoler" class="dk-grid-3 dk-sports-row">
+
+          <!-- Card 1: Fodboldskoler -->
+          <a href="#" class="dk-glow-card dk-sport-card">
+            <div class="dk-card-bg-layer">
+              <img src="images/stadium-bg.jpg" alt="" class="dk-card-bg">
+              <div class="dk-card-dark-grad"></div>
             </div>
-          </div>
-        </div>
-      </section>
-      <!-- ================= HERO SECTION END ================= -->
-
-      <!-- ================= 3. SERVICE CARDS GRID START ================= -->
-      <section class="dk-cards-section">
-
-        <!-- ROW 1: 3 Large Sports Cards -->
-        <div class="dk-row-3">
-          <a href="#" class="dk-card dk-card-lg">
-            <img src="DRONEKLIK IAMGES/images.jpg" class="dk-card-bg">
-            <div class="dk-card-gradient"></div>
-            <div class="dk-card-body">
-              <div class="dk-card-icon">⚽</div>
-              <div class="dk-card-text">
+            <!-- Player + Football Cutout (Extends above & in front of frame) -->
+            <img src="images/fodbold-player-cutout.png" alt="Fodboldspiller" class="dk-player-cutout dk-cutout-fodbold">
+            
+            <div class="dk-sport-content">
+              <div class="dk-sport-header">
+                <!-- Football Icon -->
+                <svg class="dk-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polygon points="12 7 16.5 10.3 14.8 15.5 9.2 15.5 7.5 10.3"/>
+                  <line x1="12" y1="2" x2="12" y2="7"/>
+                  <line x1="21.5" y1="9" x2="16.5" y2="10.3"/>
+                  <line x1="18" y1="20" x2="14.8" y2="15.5"/>
+                  <line x1="6" y1="20" x2="9.2" y2="15.5"/>
+                  <line x1="2.5" y1="9" x2="7.5" y2="10.3"/>
+                </svg>
                 <h3>FODBOLDSKOLER</h3>
-                <p>Gratis for klubben – minder for familien.</p>
               </div>
-              <span class="dk-circle-arrow">→</span>
+              <p>Gratis for klubben – minder for familien.</p>
             </div>
+            <span class="dk-circle-arrow">→</span>
           </a>
 
-          <a href="#" class="dk-card dk-card-lg">
-            <img src="DRONEKLIK IAMGES/images (5).jpg" alt="Håndboldskoler" class="dk-card-bg">
-            <div class="dk-card-gradient"></div>
-            <div class="dk-card-body">
-              <div class="dk-card-icon">🤾</div>
-              <div class="dk-card-text">
+          <!-- Card 2: Håndboldskoler -->
+          <a href="#" class="dk-glow-card dk-sport-card">
+            <div class="dk-card-bg-layer">
+              <img src="images/arena-bg.jpg" alt="" class="dk-card-bg">
+              <div class="dk-card-dark-grad"></div>
+            </div>
+            <!-- Player + Handball Cutout -->
+            <img src="images/haandbold-player-cutout.png" alt="Håndboldspiller" class="dk-player-cutout dk-cutout-haandbold">
+            
+            <div class="dk-sport-content">
+              <div class="dk-sport-header">
+                <!-- Handball Icon -->
+                <svg class="dk-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M12 6l4 3-1.5 5h-5L8 9l4-3z"/>
+                  <path d="M12 2v4M20 8l-4 1M17 19l-2.5-5M7 19l2.5-5M4 8l4 1"/>
+                </svg>
                 <h3>HÅNDBOLDSKOLER</h3>
-                <p>Dit barn i hovedrollen – glæden ved sporten.</p>
               </div>
-              <span class="dk-circle-arrow">→</span>
+              <p>Dit barn i hovedrollen – glæden ved sporten.</p>
             </div>
+            <span class="dk-circle-arrow">→</span>
           </a>
 
-          <a href="#" class="dk-card dk-card-lg">
-            <img src="DRONEKLIK IAMGES/images (9).jpg">
-            <div class="dk-card-gradient"></div>
-            <div class="dk-card-body">
-              <div class="dk-card-icon">🏀</div>
-              <div class="dk-card-text">
+          <!-- Card 3: Basketcamps (Unclipped text + aligned label & arrow) -->
+          <a href="#" class="dk-glow-card dk-sport-card">
+            <div class="dk-card-bg-layer">
+              <img src="images/basket-court-bg.jpg" alt="" class="dk-card-bg">
+              <div class="dk-card-dark-grad"></div>
+            </div>
+            <!-- Player + Basketball Cutout -->
+            <img src="images/basket-player-cutout.png" alt="Basketballspiller" class="dk-player-cutout dk-cutout-basket">
+            
+            <div class="dk-sport-content">
+              <div class="dk-sport-header">
+                <!-- Basketball Icon -->
+                <svg class="dk-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="12" r="10"/>
+                  <line x1="2" y1="12" x2="22" y2="12"/>
+                  <line x1="12" y1="2" x2="12" y2="22"/>
+                  <path d="M5.5 4.5c3 3.5 3 11.5 0 15"/>
+                  <path d="M18.5 4.5c-3 3.5-3 11.5 0 15"/>
+                </svg>
                 <h3>BASKETCAMPS</h3>
-                <p>Store øjeblikke – personlige sportsbilleder.</p>
               </div>
-              <span class="dk-circle-arrow">→</span>
+              <p>Store øjeblikke – personlige sportsbilleder.</p>
             </div>
+            <span class="dk-circle-arrow">→</span>
           </a>
-        </div>
 
-        <!-- ROW 2: 3 Medium Cards -->
-        <div class="dk-row-3">
-          <a href="#" class="dk-card dk-card-md">
-            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Webshop" class="dk-card-bg">
-            <div class="dk-card-gradient-left"></div>
-            <div class="dk-card-body">
-              <div class="dk-card-icon">🛒</div>
-              <div class="dk-card-text">
+        </section>
+
+        <!-- ROW 2: 3 FEATURE CARDS (WEBSHOP, KØBENHAVNERBILLEDER, KLIENTER) -->
+        <section class="dk-grid-3 dk-feature-row">
+
+          <!-- Card 4: Webshop (Laptop) -->
+          <a href="#webshop" class="dk-glow-card dk-mid-card">
+            <div class="dk-mid-text">
+              <div class="dk-mid-header">
+                <svg class="dk-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="9" cy="20" r="1.5"/>
+                  <circle cx="18" cy="20" r="1.5"/>
+                  <path d="M2 3h3l2.4 11.5a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 7H6"/>
+                </svg>
                 <h3>WEBSHOP</h3>
-                <p>Kvalitetsprodukter til sport, events og hverdagen.</p>
               </div>
-              <span class="dk-circle-arrow">→</span>
+              <p>Kvalitetsprodukter til sport,<br>events og hverdagen.</p>
             </div>
+            <div class="dk-mid-media">
+              <img src="images/webshop-laptop.png" alt="Webshop Laptop" class="dk-mid-img">
+            </div>
+            <span class="dk-circle-arrow">→</span>
           </a>
 
-          <a href="#" class="dk-card dk-card-md">
-            <img src="https://images.unsplash.com/photo-1513622470522-26c3c8a854bc?auto=format&fit=crop&w=800&q=80" alt="Københavnerbilleder" class="dk-card-bg">
-            <div class="dk-card-gradient-left"></div>
-            <div class="dk-card-body">
-              <div class="dk-card-icon">🖼️</div>
-              <div class="dk-card-text">
+          <!-- Card 5: Københavnerbilleder (Nyhavn) -->
+          <a href="#koebenhavn" class="dk-glow-card dk-mid-card">
+            <div class="dk-mid-text">
+              <div class="dk-mid-header">
+                <svg class="dk-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="3" y="4" width="18" height="16" rx="2"/>
+                  <circle cx="8.5" cy="9.5" r="1.5"/>
+                  <path d="M21 16l-5-5-4 4-3-3-6 6"/>
+                </svg>
                 <h3>KØBENHAVNERBILLEDER</h3>
-                <p>Unikke motiver fra hovedstaden – smukt indrammet.</p>
               </div>
-              <span class="dk-circle-arrow">→</span>
+              <p>Unikke motiver fra hovedstaden<br>– smukt indrammet.</p>
             </div>
+            <div class="dk-mid-media">
+              <img src="images/nyhavn.jpg" alt="Nyhavn København" class="dk-mid-img">
+            </div>
+            <span class="dk-circle-arrow">→</span>
           </a>
 
-          <a href="#" class="dk-card dk-card-md">
-            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80" alt="Klienter" class="dk-card-bg">
-            <div class="dk-card-gradient-left"></div>
-            <div class="dk-card-body">
-              <div class="dk-card-icon">🤝</div>
-              <div class="dk-card-text">
+          <!-- Card 6: Klienter (Handshake) -->
+          <a href="#klienter" class="dk-glow-card dk-mid-card">
+            <div class="dk-mid-text">
+              <div class="dk-mid-header">
+                <svg class="dk-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="8" r="3"/>
+                  <circle cx="5" cy="10" r="2.2"/>
+                  <circle cx="19" cy="10" r="2.2"/>
+                  <path d="M7 19c0-2.8 2.2-5 5-5s5 2.2 5 5"/>
+                  <path d="M1.5 19c0-2 1.5-3.5 3.5-3.5"/>
+                  <path d="M22.5 19c0-2-1.5-3.5-3.5-3.5"/>
+                </svg>
                 <h3>KLIENTER</h3>
-                <p>Kunder, der har valgt Droneklik.</p>
               </div>
-              <span class="dk-circle-arrow">→</span>
+              <p>Kunder, der har valgt<br>Droneklik.</p>
             </div>
-          </a>
-        </div>
-
-        <!-- ROW 3: 5 Compact Cards -->
-        <div class="dk-row-5">
-          <a href="#" class="dk-card dk-card-sm">
-            <img src="https://images.unsplash.com/photo-1562564055-71e051d33c19?auto=format&fit=crop&w=500&q=80" alt="Print Egne Billeder" class="dk-card-bg">
-            <div class="dk-card-gradient-left"></div>
-            <div class="dk-card-body">
-              <div class="dk-card-icon-sm">🖨️</div>
-              <h3>PRINT EGNE BILLEDER</h3>
-              <span class="dk-circle-arrow-sm">→</span>
+            <div class="dk-mid-media">
+              <img src="images/klienter-handshake.jpg" alt="Klienter Handshake" class="dk-mid-img">
             </div>
+            <span class="dk-circle-arrow">→</span>
           </a>
 
-          <a href="#" class="dk-card dk-card-sm">
-            <img src="https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=500&q=80" alt="Skilte & Facader" class="dk-card-bg">
-            <div class="dk-card-gradient-left"></div>
-            <div class="dk-card-body">
-              <div class="dk-card-icon-sm">🏢</div>
-              <h3>SKILTE &amp; FACADER</h3>
-              <span class="dk-circle-arrow-sm">→</span>
+        </section>
+
+        <!-- ROW 3: 5 COMPACT SERVICE CARDS -->
+        <section class="dk-grid-5 dk-compact-row">
+
+          <!-- 1. Print Egne Billeder -->
+          <a href="#" class="dk-glow-card dk-compact-card">
+            <div class="dk-compact-left">
+              <svg class="dk-small-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <polyline points="6 9 6 2 18 2 18 9"/>
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+                <rect x="6" y="14" width="12" height="8"/>
+              </svg>
+              <h4>PRINT EGNE<br>BILLEDER</h4>
             </div>
+            <div class="dk-compact-media">
+              <img src="images/print-billeder.jpg" alt="Print egne billeder">
+            </div>
+            <span class="dk-circle-arrow dk-arrow-sm">→</span>
           </a>
 
-          <a href="#" class="dk-card dk-card-sm">
-            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=500&q=80" alt="Tryk På Tøj" class="dk-card-bg">
-            <div class="dk-card-gradient-left"></div>
-            <div class="dk-card-body">
-              <div class="dk-card-icon-sm">👕</div>
-              <h3>TRYK PÅ TØJ</h3>
-              <span class="dk-circle-arrow-sm">→</span>
+          <!-- 2. Skilte & Facader -->
+          <a href="#" class="dk-glow-card dk-compact-card">
+            <div class="dk-compact-left">
+              <svg class="dk-small-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+                <polyline points="2 12 12 17 22 12"/>
+                <polyline points="2 17 12 22 22 17"/>
+              </svg>
+              <h4>SKILTE &amp;<br>FACADER</h4>
             </div>
+            <div class="dk-compact-media">
+              <img src="images/skilte-facader.jpg" alt="Skilte og facader">
+            </div>
+            <span class="dk-circle-arrow dk-arrow-sm">→</span>
           </a>
 
-          <a href="#" class="dk-card dk-card-sm">
-            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=500&q=80" alt="Grafisk Design" class="dk-card-bg">
-            <div class="dk-card-gradient-left"></div>
-            <div class="dk-card-body">
-              <div class="dk-card-icon-sm">✒️</div>
-              <h3>GRAFISK DESIGN</h3>
-              <span class="dk-circle-arrow-sm">→</span>
+          <!-- 3. Tryk På Tøj -->
+          <a href="#" class="dk-glow-card dk-compact-card">
+            <div class="dk-compact-left">
+              <svg class="dk-small-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M20.38 3.46L16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/>
+              </svg>
+              <h4>TRYK PÅ<br>TØJ</h4>
             </div>
+            <div class="dk-compact-media">
+              <img src="images/tryk-toej.jpg" alt="Tryk på tøj">
+            </div>
+            <span class="dk-circle-arrow dk-arrow-sm">→</span>
           </a>
 
-          <a href="#" class="dk-card dk-card-sm">
-            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=500&q=80" alt="Hjemmesider & Webdesign" class="dk-card-bg">
-            <div class="dk-card-gradient-left"></div>
-            <div class="dk-card-body">
-              <div class="dk-card-icon-sm">💻</div>
-              <h3>HJEMMESIDER &amp; WEBDESIGN</h3>
-              <span class="dk-circle-arrow-sm">→</span>
+          <!-- 4. Grafisk Design -->
+          <a href="#" class="dk-glow-card dk-compact-card">
+            <div class="dk-compact-left">
+              <svg class="dk-small-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+                <circle cx="11" cy="11" r="2"/>
+              </svg>
+              <h4>GRAFISK<br>DESIGN</h4>
             </div>
-          </a>
-        </div>
-
-        <!-- ROW 4: 5 Compact Cards -->
-        <div class="dk-row-5">
-          <a href="#" class="dk-card dk-card-sm">
-            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=500&q=80" alt="Portrætter" class="dk-card-bg">
-            <div class="dk-card-gradient-left"></div>
-            <div class="dk-card-body">
-              <div class="dk-card-icon-sm">📷</div>
-              <h3>PORTRÆTTER</h3>
-              <span class="dk-circle-arrow-sm">→</span>
+            <div class="dk-compact-media">
+              <img src="images/grafisk-design.jpg" alt="Grafisk design">
             </div>
+            <span class="dk-circle-arrow dk-arrow-sm">→</span>
           </a>
 
-          <a href="#" class="dk-card dk-card-sm">
-            <img src="https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=500&q=80" alt="Dronebilleder & Videoer" class="dk-card-bg">
-            <div class="dk-card-gradient-left"></div>
-            <div class="dk-card-body">
-              <div class="dk-card-icon-sm">🚁</div>
-              <h3>DRONEBILLEDER &amp; VIDEOER</h3>
-              <span class="dk-circle-arrow-sm">→</span>
+          <!-- 5. Hjemmesider & Webdesign -->
+          <a href="#" class="dk-glow-card dk-compact-card">
+            <div class="dk-compact-left">
+              <svg class="dk-small-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="2" y="3" width="20" height="14" rx="2"/>
+                <line x1="8" y1="21" x2="16" y2="21"/>
+                <line x1="12" y1="17" x2="12" y2="21"/>
+              </svg>
+              <h4>HJEMMESIDER &amp;<br>WEBDESIGN</h4>
             </div>
+            <div class="dk-compact-media">
+              <img src="images/webdesign-devices.jpg" alt="Hjemmesider og webdesign">
+            </div>
+            <span class="dk-circle-arrow dk-arrow-sm">→</span>
           </a>
 
-          <a href="#" class="dk-card dk-card-sm">
-            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=500&q=80" alt="Sport" class="dk-card-bg">
-            <div class="dk-card-gradient-left"></div>
-            <div class="dk-card-body">
-              <div class="dk-card-icon-sm">🏃</div>
-              <h3>SPORT</h3>
-              <span class="dk-circle-arrow-sm">→</span>
+        </section>
+
+        <!-- ROW 4: 5 COMPACT SERVICE CARDS -->
+        <section class="dk-grid-5 dk-compact-row">
+
+          <!-- 6. Portrætter -->
+          <a href="#" class="dk-glow-card dk-compact-card">
+            <div class="dk-compact-left">
+              <svg class="dk-small-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+              </svg>
+              <h4>PORTRÆTTER</h4>
             </div>
+            <div class="dk-compact-media">
+              <img src="images/portraetter.jpg" alt="Portrætter">
+            </div>
+            <span class="dk-circle-arrow dk-arrow-sm">→</span>
           </a>
 
-          <a href="#" class="dk-card dk-card-sm">
-            <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=500&q=80" alt="Pressefoto" class="dk-card-bg">
-            <div class="dk-card-gradient-left"></div>
-            <div class="dk-card-body">
-              <div class="dk-card-icon-sm">📰</div>
-              <h3>PRESSEFOTO</h3>
-              <span class="dk-circle-arrow-sm">→</span>
+          <!-- 7. Dronebilleder & Videoer -->
+          <a href="#" class="dk-glow-card dk-compact-card">
+            <div class="dk-compact-left">
+              <svg class="dk-small-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M2 7h6M16 7h6M5 7v3l7 3 7-3V7M9 13l-2 6M15 13l2 6"/>
+              </svg>
+              <h4>DRONEBILLEDER<br>&amp; VIDEOER</h4>
             </div>
+            <div class="dk-compact-media">
+              <img src="images/drone-video.jpg" alt="Dronebilleder og videoer">
+            </div>
+            <span class="dk-circle-arrow dk-arrow-sm">→</span>
           </a>
 
-          <a href="#" class="dk-card dk-card-sm">
-            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=500&q=80" alt="Kontakt" class="dk-card-bg">
-            <div class="dk-card-gradient-left"></div>
-            <div class="dk-card-body">
-              <div class="dk-card-icon-sm">✉️</div>
-              <h3>KONTAKT</h3>
-              <span class="dk-circle-arrow-sm">→</span>
+          <!-- 8. Sport -->
+          <a href="#" class="dk-glow-card dk-compact-card">
+            <div class="dk-compact-left">
+              <svg class="dk-small-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="14" cy="4" r="2"/>
+                <path d="M18 11l-4-2-4 2-3 4M11 13l3 4v5M8 17l-3 4"/>
+              </svg>
+              <h4>SPORT</h4>
             </div>
+            <div class="dk-compact-media">
+              <img src="images/sport-balls.jpg" alt="Sport">
+            </div>
+            <span class="dk-circle-arrow dk-arrow-sm">→</span>
           </a>
-        </div>
 
-      </section>
-      <!-- ================= SERVICE CARDS GRID END ================= -->
+          <!-- 9. Pressefoto -->
+          <a href="#" class="dk-glow-card dk-compact-card">
+            <div class="dk-compact-left">
+              <svg class="dk-small-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="4" y="2" width="16" height="20" rx="2"/>
+                <line x1="8" y1="7" x2="16" y2="7"/>
+                <line x1="8" y1="12" x2="16" y2="12"/>
+                <line x1="8" y1="17" x2="13" y2="17"/>
+              </svg>
+              <h4>PRESSEFOTO</h4>
+            </div>
+            <div class="dk-compact-media">
+              <img src="images/pressefoto.jpg" alt="Pressefoto">
+            </div>
+            <span class="dk-circle-arrow dk-arrow-sm">→</span>
+          </a>
 
-    </div>
-  </main>
+          <!-- 10. Kontakt -->
+          <a href="#kontakt" class="dk-glow-card dk-compact-card">
+            <div class="dk-compact-left">
+              <svg class="dk-small-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+              <h4>KONTAKT</h4>
+            </div>
+            <div class="dk-compact-media">
+              <img src="images/kontakt-support.jpg" alt="Kontakt">
+            </div>
+            <span class="dk-circle-arrow dk-arrow-sm">→</span>
+          </a>
 
-  <!-- ================= 4. FOOTER SECTION START ================= -->
-  <footer class="dk-footer">
-    <div class="dk-footer-container">
+        </section>
 
-      <!-- Item 1: Betalingsmetoder -->
-      <div class="dk-footer-col">
-        <span class="dk-footer-label">BETALINGSMETODER</span>
-        <div class="dk-payment-badges">
-          <span class="dk-pay-pill mp">MobilePay</span>
-          <span class="dk-pay-pill visa">VISA</span>
-          <span class="dk-pay-circles">
-            <i class="mc-red"></i><i class="mc-yellow"></i>
-          </span>
-        </div>
       </div>
+    </main>
 
-      <div class="dk-footer-sep"></div>
+    <!-- ================= FOOTER BAR ================= -->
+    <footer id="kontakt" class="dk-footer">
+      <div class="dk-container dk-footer-inner">
 
-      <!-- Item 2: Address -->
-      <div class="dk-footer-col dk-footer-row">
-        <span class="dk-footer-icon">📍</span>
-        <div>
-          <strong>Droneklik</strong>
-          <p>Borgmester Christinensgade 35<br>2450 SV – København</p>
+        <!-- Col 1: Betalingsmetoder -->
+        <div class="dk-footer-col">
+          <span class="dk-footer-heading">BETALINGSMETODER</span>
+          <div class="dk-payment-badges">
+            <span class="dk-pay-badge dk-pay-mobilepay">MobilePay</span>
+            <span class="dk-pay-badge dk-pay-visa">VISA</span>
+            <span class="dk-pay-badge dk-pay-mc" aria-label="Mastercard">
+              <span class="mc-red"></span><span class="mc-yellow"></span>
+            </span>
+          </div>
         </div>
-      </div>
 
-      <div class="dk-footer-sep"></div>
-
-      <!-- Item 3: Phone -->
-      <div class="dk-footer-col dk-footer-row">
-        <span class="dk-footer-icon">📞</span>
-        <a href="tel:26665959" class="dk-footer-phone">26 66 59 59</a>
-      </div>
-
-      <div class="dk-footer-sep"></div>
-
-      <!-- Item 4: CVR -->
-      <div class="dk-footer-col dk-footer-row">
-        <span class="dk-footer-icon">📄</span>
-        <span class="dk-footer-cvr">CVR: 41049960</span>
-      </div>
-
-      <div class="dk-footer-sep"></div>
-
-      <!-- Item 5: Instagram -->
-      <div class="dk-footer-col dk-footer-row">
-        <span class="dk-insta-badge">📷</span>
-        <div>
-          <span class="dk-footer-label">INSTAGRAM</span>
-          <a href="#" class="dk-footer-link">@droneklikcom</a>
+        <!-- Col 2: Address -->
+        <div class="dk-footer-col dk-footer-with-icon">
+          <svg class="dk-footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+          <div>
+            <strong>Droneklik</strong>
+            <p>Borgmester Christinensgade 35<br>2450 SV - København</p>
+          </div>
         </div>
-      </div>
 
-      <div class="dk-footer-sep"></div>
-
-      <!-- Item 6: Terms & GDPR -->
-      <div class="dk-footer-col dk-footer-row">
-        <span class="dk-footer-icon">📑</span>
-        <div>
-          <span class="dk-footer-label">HANDELSBETINGELSER</span>
-          <p>Salgs- og leveringsbetingelser<br>Privatlivspolitik (GDPR)</p>
+        <!-- Col 3: Phone -->
+        <div class="dk-footer-col dk-footer-with-icon">
+          <svg class="dk-footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <a href="tel:+4526665959" class="dk-footer-phone">26 66 59 59</a>
         </div>
-      </div>
 
-    </div>
-  </footer>
-  <!-- ================= FOOTER SECTION END ================= -->
+        <!-- Col 4: CVR -->
+        <div class="dk-footer-col dk-footer-with-icon">
+          <svg class="dk-footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <rect x="4" y="2" width="16" height="20" rx="2"/>
+            <line x1="8" y1="7" x2="16" y2="7"/>
+            <line x1="8" y1="11" x2="16" y2="11"/>
+            <line x1="8" y1="15" x2="13" y2="15"/>
+          </svg>
+          <span class="dk-footer-cvr">CVR: 41049960</span>
+        </div>
+
+        <!-- Col 5: Instagram -->
+        <div class="dk-footer-col dk-footer-with-icon">
+          <a href="https://instagram.com/droneklikcom" target="_blank" rel="noopener" class="dk-insta-link">
+            <span class="dk-insta-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="1" fill="#ffffff"/>
+              </svg>
+            </span>
+            <div>
+              <span class="dk-footer-heading">INSTAGRAM</span>
+              <strong>@droneklikcom</strong>
+            </div>
+          </a>
+        </div>
+
+        <!-- Col 6: Handelsbetingelser -->
+        <div class="dk-footer-col dk-footer-with-icon">
+          <svg class="dk-footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <rect x="4" y="2" width="16" height="20" rx="2"/>
+            <line x1="8" y1="7" x2="16" y2="7"/>
+            <line x1="8" y1="11" x2="16" y2="11"/>
+            <line x1="8" y1="15" x2="14" y2="15"/>
+          </svg>
+          <div>
+            <span class="dk-footer-heading">HANDELSBETINGELSER</span>
+            <p>
+              <a href="#betingelser">Salgs- og leveringsbetingelser</a><br>
+              <a href="#gdpr">Privatlivspolitik (GDPR)</a>
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </footer>
+
+  </div>
 
 </body>
 </html>
